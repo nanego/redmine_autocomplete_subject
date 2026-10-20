@@ -10,7 +10,7 @@ Redmine::Plugin.register :redmine_autocomplete_subject do
   author_url 'mailto:contact@vincent-robert.com'
 
   project_module :autocomplete_subject do
-    permission :set_autocomplete_subject_pattern, {  }
+    permission :set_autocomplete_subject_pattern, { autocompleted_fields: [:update_by_project] }
   end
 
 end
